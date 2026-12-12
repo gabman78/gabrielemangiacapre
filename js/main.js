@@ -1,6 +1,6 @@
 import * as THREE from '../vendor/three.module.min.js';
-import { buildShapes } from './shapes.js?v=202612121903';
-import { renderContent } from './content.js?v=202612121903';
+import { buildShapes } from './shapes.js?v=202612121908';
+import { renderContent } from './content.js?v=202612121908';
 
 const isTouch = matchMedia('(hover: none), (pointer: coarse)').matches;
 const FAST = new URLSearchParams(location.search).has('fast'); // debug: skip loader/intro
@@ -471,6 +471,21 @@ function initInteractions() {
     });
     el.addEventListener('pointerleave', () => { el.style.transform = ''; });
   });
+}
+
+/* ============================================================
+   Mobile menu
+   ============================================================ */
+{
+  const btn = document.querySelector('.menu-btn');
+  const setOpen = (open) => {
+    document.body.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+  btn.addEventListener('click', () => setOpen(!document.body.classList.contains('menu-open')));
+  document.querySelectorAll('.mobile-menu a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
 }
 
 /* ============================================================

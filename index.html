@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=202612121903" />
+  <link rel="stylesheet" href="css/style.css?v=202612121908" />
 </head>
 <body class="is-loading">
 
@@ -39,7 +39,18 @@
       <a href="#experience" data-scramble>Experience</a>
       <a href="#contact" data-scramble>Contact</a>
     </nav>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><i></i><i></i></button>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Sections">
+    <a href="#about"><span class="mono">01</span>About</a>
+    <a href="#publications"><span class="mono">02</span>Publications</a>
+    <a href="#projects"><span class="mono">03</span>Projects</a>
+    <a href="#experience"><span class="mono">04</span>Experience</a>
+    <a href="#education"><span class="mono">05</span>Education</a>
+    <a href="#skills"><span class="mono">06</span>Skills</a>
+    <a href="#contact"><span class="mono">07</span>Contact</a>
+  </nav>
 
   <aside class="progress" aria-hidden="true">
     <span class="mono progress-num">01</span>
@@ -207,7 +218,6 @@
             <div class="thesis">
               <span class="mono thesis-label">Thesis · FedGenAI</span>
               <p>A federated framework that trains large sequence models to generate synthetic network traffic without sharing raw data. Evaluated on MIRAGE-2019 under IID and non-IID splits.</p>
-              <div class="thesis-stat"><span class="stat-num" data-count="82.4">0</span><span class="stat-num">%</span><span class="mono stat-label">F1 in non-IID with 2–5 clients,<br />on par with centralized training</span></div>
               <p class="mono meta">Supervisors: A. Pescapé · D. Ciuonzo · F. Cerasuolo</p>
             </div>
           </article>
@@ -267,6 +277,6 @@
 
   </main>
 
-  <script type="module" src="js/main.js?v=202612121903"></script>
+  <script type="module" src="js/main.js?v=202612121908"></script>
 </body>
 </html>
