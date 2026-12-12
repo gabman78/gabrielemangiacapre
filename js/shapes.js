@@ -182,5 +182,5 @@ function portal(N) {
 }
 
 export function buildShapes(N) {
-  return [core(N), network(N), helix(N), knot(N), terrain(N), galaxy(N), lattice(N), portal(N)];
+  return [core(N), network(N), galaxy(N), terrain(N), helix(N), knot(N), lattice(N), portal(N)];
 }

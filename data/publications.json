@@ -1,0 +1,163 @@
+{
+  "updated": "2026-12-12",
+  "profile": {
+    "url": "https://scholar.google.com/citations?user=KHmw3P8AAAAJ&hl=en",
+    "metrics": {
+      "citations": 1,
+      "h_index": 1,
+      "i10_index": 0
+    },
+    "publications": 4
+  },
+  "items": [
+    {
+      "title": "When Explanations Help Attackers: XAI-Guided Adversarial Attacks to Network Intrusion Detection Systems",
+      "authors": [
+        {
+          "name": "G Mangiacapre",
+          "me": true
+        },
+        {
+          "name": "A Nascita",
+          "me": false
+        },
+        {
+          "name": "F Cerasuolo",
+          "me": false
+        },
+        {
+          "name": "A Montieri",
+          "me": false
+        },
+        {
+          "name": "A Pescape",
+          "me": false
+        }
+      ],
+      "venue": "2026 IFIP Networking Conference (IFIP Networking), 1-6, 2026",
+      "year": 2026,
+      "citations": 1,
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KHmw3P8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KHmw3P8AAAAJ:u5HHmVD_uO8C",
+        "doi": "https://doi.org/10.23919/ifipnetworking70592.2026.11579020"
+      },
+      "venue_short": "IFIP Networking",
+      "type": "conference",
+      "topics": [
+        "XAI",
+        "Adversarial ML",
+        "Intrusion Detection"
+      ]
+    },
+    {
+      "title": "Towards Privacy-Preserving and Continual Intrusion Detection Systems in Internet of Medical Things",
+      "authors": [
+        {
+          "name": "G Mangiacapre",
+          "me": true
+        },
+        {
+          "name": "F Cerasuolo",
+          "me": false
+        },
+        {
+          "name": "A Nascita",
+          "me": false
+        },
+        {
+          "name": "A Montieri",
+          "me": false
+        },
+        {
+          "name": "A Pescapé",
+          "me": false
+        }
+      ],
+      "venue": "2026 International Conference on Smart Applications, Communications and …, 2026",
+      "year": 2026,
+      "citations": 0,
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KHmw3P8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KHmw3P8AAAAJ:d1gkVwhDpl0C",
+        "doi": "https://doi.org/10.1109/smartnets69662.2026.11604719"
+      },
+      "venue_short": "IEEE SmartNets",
+      "type": "conference",
+      "topics": [
+        "Intrusion Detection",
+        "Continual Learning",
+        "Privacy",
+        "IoMT"
+      ]
+    },
+    {
+      "title": "Synthetic Network Traffic Generation via Federated Generative AI for Traffic Classification",
+      "authors": [
+        {
+          "name": "G Mangiacapre",
+          "me": true
+        },
+        {
+          "name": "F Cerasuolo",
+          "me": false
+        },
+        {
+          "name": "A Nascita",
+          "me": false
+        },
+        {
+          "name": "D Ciuonzo",
+          "me": false
+        },
+        {
+          "name": "A Pescapé",
+          "me": false
+        }
+      ],
+      "venue": "NOMS 2026-2026 IEEE Network Operations and Management Symposium, 1-6, 2026",
+      "year": 2026,
+      "citations": 0,
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KHmw3P8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KHmw3P8AAAAJ:u-x6o8ySG0sC",
+        "doi": "https://doi.org/10.1109/noms69089.2026.11668294"
+      },
+      "venue_short": "IEEE NOMS",
+      "type": "conference",
+      "topics": [
+        "Federated Learning",
+        "GenAI",
+        "Network Traffic"
+      ]
+    },
+    {
+      "title": "The Cybersecurity Dataset Observatory: Which Data for AI in Cybersecurity?",
+      "authors": [
+        {
+          "name": "F Cerasuolo",
+          "me": false
+        },
+        {
+          "name": "G Mangiacapre",
+          "me": true
+        },
+        {
+          "name": "A Pescapè",
+          "me": false
+        }
+      ],
+      "venue": "arXiv preprint arXiv:2611.20812, 2026",
+      "year": 2026,
+      "citations": 0,
+      "links": {
+        "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KHmw3P8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KHmw3P8AAAAJ:qjMakFHDy7sC",
+        "doi": "https://doi.org/10.48550/arxiv.2611.20812",
+        "pdf": "https://arxiv.org/pdf/2611.20812",
+        "arxiv": "https://arxiv.org/abs/2611.20812"
+      },
+      "venue_short": "arXiv",
+      "type": "preprint",
+      "topics": [
+        "Datasets"
+      ]
+    }
+  ]
+}

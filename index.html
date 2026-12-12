@@ -34,9 +34,9 @@
     <a href="#intro" class="logo" data-scramble>G/M</a>
     <nav class="nav-links">
       <a href="#about" data-scramble>About</a>
-      <a href="#experience" data-scramble>Experience</a>
-      <a href="#research" data-scramble>Research</a>
+      <a href="#publications" data-scramble>Publications</a>
       <a href="#projects" data-scramble>Projects</a>
+      <a href="#experience" data-scramble>Experience</a>
       <a href="#contact" data-scramble>Contact</a>
     </nav>
   </header>
@@ -81,201 +81,170 @@
               <p class="mono profile-role">PhD Student · ARCLAB<br />Naples, Italy</p>
             </div>
           </div>
-          <h2 class="split" data-reveal>Intrusion detection, adversarial ML, federated GenAI.</h2>
+          <h2 class="split" data-reveal>Making intrusion detection smarter, sturdier and private.</h2>
           <p class="lead" data-reveal>
-            I'm a PhD student in Information Technology and Electrical Engineering (42nd cycle) at the
-            University of Naples “Federico II”, working in the ARCLAB group on a thematic scholarship in
-            <strong>AI for Cybersecurity</strong> in collaboration with <strong>Leonardo S.p.A.</strong>
+            I'm a PhD student in Information Technology and Electrical Engineering at the University of Naples
+            “Federico II”, in the ARCLAB group, on a thematic scholarship in <strong>AI for Cybersecurity</strong>.
+            I study how machine learning reads network traffic, how it can be fooled, and how it can learn
+            collaboratively without sharing raw data.
           </p>
-          <p data-reveal>
-            My research focuses on making Network Intrusion Detection Systems smarter, more robust and privacy-aware:
-            from explainable adversarial attacks to federated, continual and generative learning on network traffic.
-          </p>
-          <ul class="tags" data-reveal>
-            <li>Network Intrusion Detection</li>
-            <li>Adversarial ML &amp; XAI</li>
-            <li>Federated Learning</li>
-            <li>Continual Learning</li>
-            <li>Privacy-preserving ML</li>
-            <li>GenAI for synthetic traffic</li>
-            <li>Traffic Classification</li>
-          </ul>
-          <div class="stats" data-reveal>
-            <div><span class="stat-num">110<small>/110</small></span><span class="mono stat-label">MSc cum laude</span></div>
-            <div><span class="stat-num">#1</span><span class="mono stat-label">Research fellowship rank</span></div>
-            <div><span class="stat-num">#2</span><span class="mono stat-label">PhD admission rank</span></div>
+          <div class="live-stats" data-reveal>
+            <div><span class="stat-num" data-stat="publications">–</span><span class="mono stat-label">Publications</span></div>
+            <div><span class="stat-num" data-stat="citations">–</span><span class="mono stat-label">Citations</span></div>
+            <div><span class="stat-num" data-stat="repos">–</span><span class="mono stat-label">Public repos</span></div>
+            <div><span class="stat-num">110<small>L</small></span><span class="mono stat-label">MSc grade</span></div>
+          </div>
+          <div class="areas">
+            <div class="area" data-reveal><span class="area-glyph">⌖</span><h3>Intrusion Detection</h3><p>Deep models that classify and flag malicious network traffic.</p></div>
+            <div class="area" data-reveal><span class="area-glyph">⚠</span><h3>Adversarial ML &amp; XAI</h3><p>Using explanations to attack NIDS, and to harden them.</p></div>
+            <div class="area" data-reveal><span class="area-glyph">⟲</span><h3>Federated &amp; Continual</h3><p>Decentralized learning that doesn't forget past attacks.</p></div>
+            <div class="area" data-reveal><span class="area-glyph">✧</span><h3>GenAI for Traffic</h3><p>Transformers and diffusion models for synthetic traffic.</p></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2 · EXPERIENCE -->
+    <!-- 2 · PUBLICATIONS -->
+    <section id="publications" class="section section-wide" data-section data-label="Publications">
+      <div class="wrap">
+        <div class="wide-head">
+          <div>
+            <p class="mono kicker" data-reveal>02 — Publications</p>
+            <h2 class="split" data-reveal>Research papers.</h2>
+          </div>
+          <div class="sync" data-reveal>
+            <div class="metrics" id="scholar-metrics"></div>
+            <a class="mono sync-note" id="scholar-sync" href="https://scholar.google.com/citations?user=KHmw3P8AAAAJ" target="_blank" rel="noopener">
+              <i class="pulse"></i><span>Synced from Google Scholar</span>
+            </a>
+          </div>
+        </div>
+        <div class="filters" id="pub-filters" role="tablist" data-reveal></div>
+        <div class="pub-grid" id="pub-grid">
+          <noscript><p>Publications are listed on <a class="link" href="https://scholar.google.com/citations?user=KHmw3P8AAAAJ">Google Scholar</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · PROJECTS -->
+    <section id="projects" class="section section-wide" data-section data-label="Projects">
+      <div class="wrap">
+        <div class="wide-head">
+          <div>
+            <p class="mono kicker" data-reveal>03 — Projects</p>
+            <h2 class="split" data-reveal>Things I've built.</h2>
+          </div>
+          <a class="mono sync-note" href="https://github.com/gabman78" target="_blank" rel="noopener" data-reveal>
+            <i class="pulse"></i><span>Live from GitHub · @gabman78</span>
+          </a>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <div class="more-repos" id="more-repos" hidden>
+          <p class="mono kicker" data-reveal>More on GitHub</p>
+          <div class="repo-grid" id="repo-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · EXPERIENCE -->
     <section id="experience" class="section" data-section data-label="Experience">
       <div class="wrap">
         <div class="col">
-          <p class="mono kicker" data-reveal>02 — Education &amp; Experience</p>
-          <h2 class="split" data-reveal>The path so far.</h2>
+          <p class="mono kicker" data-reveal>04 — Experience</p>
+          <h2 class="split" data-reveal>Where I've worked.</h2>
           <ol class="timeline">
             <li data-reveal>
               <span class="mono t-date">Nov '26 — Present</span>
-              <h3>PhD Student in ITEE, 42nd cycle</h3>
-              <p class="t-org">University of Naples “Federico II” — ARCLAB · Naples</p>
-              <p>Thematic scholarship in <strong>AI for Cybersecurity</strong>, in collaboration with <strong>Leonardo S.p.A.</strong></p>
+              <h3>PhD Student · ITEE, 42nd cycle</h3>
+              <p class="t-org">ARCLAB · University of Naples “Federico II”</p>
+              <p>Thematic scholarship in AI for Cybersecurity, in collaboration with Leonardo S.p.A.</p>
             </li>
             <li data-reveal>
               <span class="mono t-date">Feb '26 — Oct '26</span>
               <h3>Postgraduate Researcher</h3>
-              <p class="t-org">ARCLAB — University of Naples “Federico II”</p>
-              <p>Research Fellowship in <em>AI Solutions for Digital Health and Cybersecurity</em>.</p>
-              <ul>
-                <li>Designed and benchmarked deep learning models for generation and classification of multi-protocol network traffic.</li>
-                <li>Engineered XAI-driven adversarial perturbations to expose and mitigate NIDS vulnerabilities.</li>
-                <li>Built scalable Federated Learning architectures tackling catastrophic forgetting with privacy preservation.</li>
-                <li>Used Transformers and Diffusion Models for high-fidelity synthetic traffic generation.</li>
-                <li>Designed and built the <strong>AI Cybersecurity Dataset Observatory</strong>.</li>
-              </ul>
+              <p class="t-org">ARCLAB · Research Fellowship in AI for Digital Health &amp; Cybersecurity</p>
+              <details>
+                <summary class="mono">What I did</summary>
+                <ul>
+                  <li>Deep learning models to generate and classify multi-protocol network traffic.</li>
+                  <li>XAI-driven adversarial perturbations to expose and fix NIDS weaknesses.</li>
+                  <li>Federated Learning architectures that resist catastrophic forgetting and preserve privacy.</li>
+                  <li>Transformers and diffusion models for high-fidelity synthetic traffic.</li>
+                  <li>Designed and built the AI Cybersecurity Dataset Observatory.</li>
+                </ul>
+              </details>
             </li>
             <li data-reveal>
               <span class="mono t-date">Sep '25 — Feb '26</span>
               <h3>Undergraduate Researcher</h3>
-              <p class="t-org">ARCLAB — University of Naples “Federico II”</p>
-              <p>Traffic analysis &amp; classification · XAI-guided adversarial attacks on NIDS · Federated Class-Incremental Learning · Federated GenAI for traffic generation.</p>
+              <p class="t-org">ARCLAB · University of Naples “Federico II”</p>
+              <p>Traffic classification, XAI-guided attacks on NIDS, federated class-incremental learning, federated GenAI.</p>
             </li>
             <li data-reveal>
               <span class="mono t-date">2025 — 2026</span>
-              <h3>Freelance Web Developer</h3>
-              <p class="t-org">Full-stack development</p>
-              <p>Production Django apps: an e-commerce clothing store, a B&amp;B showcase platform, and IoRestauro, an AI-assisted platform for an art restorer.</p>
-            </li>
-            <li data-reveal>
-              <span class="mono t-date">2024 — 2026</span>
-              <h3>MSc in Computer Engineering — 110/110 cum laude</h3>
-              <p class="t-org">University of Naples “Federico II”</p>
-              <p>Data Engineering &amp; Artificial Intelligence, with a curriculum including Cybersecurity.</p>
-            </li>
-            <li data-reveal>
-              <span class="mono t-date">2021 — 2024</span>
-              <h3>BSc in Computer Engineering</h3>
-              <p class="t-org">University of Naples “Federico II”</p>
+              <h3>Freelance Full-stack Developer</h3>
+              <p class="t-org">Django · production web apps</p>
+              <p>An e-commerce clothing store, a B&amp;B showcase platform and IoRestauro.</p>
             </li>
           </ol>
         </div>
       </div>
     </section>
 
-    <!-- 3 · RESEARCH / THESES -->
-    <section id="research" class="section" data-section data-label="Research">
+    <!-- 5 · EDUCATION -->
+    <section id="education" class="section" data-section data-label="Education">
       <div class="wrap">
         <div class="col">
-          <p class="mono kicker" data-reveal>03 — Theses</p>
-          <h2 class="split" data-reveal>FedGenAI.</h2>
-          <p class="mono meta" data-reveal>MSc Thesis · Jul '25 — Jan '26 · Supervisors: Prof. A. Pescapé, Prof. D. Ciuonzo, Dr. F. Cerasuolo</p>
-          <p class="lead" data-reveal><em>A Federated Learning Framework for Network Traffic Generation using Generative AI models.</em></p>
-          <p data-reveal>
-            Privacy regulations and data silos make it hard to collect the datasets AI-based security needs.
-            FedGenAI combines large sequence models with Federated Learning to generate synthetic traffic collaboratively,
-            without exchanging raw data. Evaluated on the Mirage-2019 mobile traffic dataset under IID and non-IID partitions,
-            benchmarking architectures, aggregation strategies and quantization methods.
-          </p>
-          <div class="stats" data-reveal>
-            <div><span class="stat-num" data-count="82.4">0</span><span class="stat-num-suffix">%</span><span class="mono stat-label">F1, non-IID, 2–5 clients</span></div>
-            <div><span class="stat-num">≈</span><span class="mono stat-label">Centralized synthetic training</span></div>
-          </div>
-
-          <div class="sub-block" data-reveal>
-            <p class="mono meta">BSc Thesis · Dec '23 — Feb '24 · Supervisor: Prof. S. Marrone</p>
-            <h3>Digital Photography in the Era of Generative Models</h3>
-            <p>How generative AI and text-to-image architectures are redefining visual content creation — their mechanics, professional applications and the ethical debate around AI-generated media.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 · PROJECTS -->
-    <section id="projects" class="section" data-section data-label="Projects">
-      <div class="wrap">
-        <div class="col col-wide">
-          <p class="mono kicker" data-reveal>04 — Released Projects</p>
-          <h2 class="split" data-reveal>Things I've shipped.</h2>
-          <div class="cards">
-            <a class="card" href="https://traffic-arclab.github.io/observatory/" target="_blank" rel="noopener" data-reveal data-tilt>
-              <span class="mono card-year">2026 · Research tool</span>
-              <h3>AI Cybersecurity Dataset Observatory</h3>
-              <p>Curated, continuously updated public catalog of datasets for AI in cybersecurity, with a companion paper. Common taxonomy, verified scope and lineage between original and derived datasets. Weekly updates, public changelog, community suggestions.</p>
-              <span class="mono card-link">traffic-arclab.github.io/observatory ↗</span>
-            </a>
-            <a class="card" href="https://traffic-arclab.github.io/" target="_blank" rel="noopener" data-reveal data-tilt>
-              <span class="mono card-year">2026 · Website</span>
-              <h3>Traffic ARCLAB — Research Group Website</h3>
-              <p>The whole new website of the Traffic research group (DIETI): people, research, publications, news, datasets (e.g. MIRAGE), workshops, openings and the integrated Dataset Observatory. Responsive, light/dark theme.</p>
-              <span class="mono card-link">traffic-arclab.github.io ↗</span>
-            </a>
-            <div class="card" data-reveal data-tilt>
-              <span class="mono card-year">2026 · Freelance</span>
-              <h3>IoRestauro — AI-Assisted Art Restoration</h3>
-              <p>Digital assistant for an art restorer: colour analysis matched to historical pigments, material recognition via visual embeddings, iconographic hypotheses from a VLM, RAG chat over a restoration knowledge base, and flagged reintegration proposals.</p>
-              <span class="mono card-stack">FastAPI · PostgreSQL + pgvector · OpenCV · colour-science · Claude API</span>
+          <p class="mono kicker" data-reveal>05 — Education</p>
+          <h2 class="split" data-reveal>Where I studied.</h2>
+          <article class="edu" data-reveal data-tilt>
+            <div class="edu-top">
+              <span class="mono t-date">2024 — 2026</span>
+              <span class="badge">110/110 cum laude</span>
             </div>
-            <a class="card" href="https://github.com/gabman78/BloodBuddyAI" target="_blank" rel="noopener" data-reveal data-tilt>
-              <span class="mono card-year">2025 · Health AI</span>
-              <h3>BloodBuddyAI</h3>
-              <p>OCR + advanced RAG for blood-test report analysis. Integrates clinical history with a synthetic NHANES-derived dataset (on Hugging Face, 250+ downloads), BioBERT for medical NER and LLaMA4 for interactive interpretations.</p>
-              <span class="mono card-link">github.com/gabman78/BloodBuddyAI ↗</span>
-            </a>
-            <a class="card" href="https://github.com/gabman78/Voice2Care" target="_blank" rel="noopener" data-reveal data-tilt>
-              <span class="mono card-year">2025 · Health AI</span>
-              <h3>Voice2Care</h3>
-              <p>Voice-to-report automation for healthcare: Whisper speech-to-text turns the doctor's dictation into structured PDF reports, updates the patient database in real time and surfaces insights across the dataset.</p>
-              <span class="mono card-link">github.com/gabman78/Voice2Care ↗</span>
-            </a>
-          </div>
+            <h3>MSc in Computer Engineering</h3>
+            <p class="t-org">Federico II · Data Engineering &amp; AI, with Cybersecurity</p>
+            <div class="thesis">
+              <span class="mono thesis-label">Thesis · FedGenAI</span>
+              <p>A federated framework that trains large sequence models to generate synthetic network traffic without sharing raw data. Evaluated on MIRAGE-2019 under IID and non-IID splits.</p>
+              <div class="thesis-stat"><span class="stat-num" data-count="82.4">0</span><span class="stat-num">%</span><span class="mono stat-label">F1 in non-IID with 2–5 clients,<br />on par with centralized training</span></div>
+              <p class="mono meta">Supervisors: A. Pescapé · D. Ciuonzo · F. Cerasuolo</p>
+            </div>
+          </article>
+          <article class="edu" data-reveal data-tilt>
+            <div class="edu-top"><span class="mono t-date">2021 — 2024</span></div>
+            <h3>BSc in Computer Engineering</h3>
+            <p class="t-org">Federico II</p>
+            <div class="thesis">
+              <span class="mono thesis-label">Thesis · Digital Photography in the Era of Generative Models</span>
+              <p>How text-to-image models are reshaping visual content creation: how they work, where professionals use them, and the ethics of AI-generated media.</p>
+              <p class="mono meta">Supervisor: S. Marrone</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 5 · PUBLICATIONS & AWARDS -->
-    <section id="publications" class="section" data-section data-label="Publications">
-      <div class="wrap">
-        <div class="col">
-          <p class="mono kicker" data-reveal>05 — Publications &amp; Awards</p>
-          <h2 class="split" data-reveal>Papers &amp; recognition.</h2>
-
-          <div class="pub" data-reveal>
-            <span class="mono pub-tag">Under review · 2026</span>
-            <p>F. Cerasuolo, <strong>G. Mangiacapre</strong>, A. Pescapè — <em>The Cybersecurity Dataset Observatory: Which Data for AI in Cybersecurity?</em></p>
-            <a class="mono link" href="https://arxiv.org/abs/2611.20812" target="_blank" rel="noopener" data-scramble>arXiv:2611.20812 ↗</a>
-          </div>
-          <p data-reveal class="muted">Full list of conference publications on
-            <a class="link" href="https://scholar.google.com/citations?user=KHmw3P8AAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
-          </p>
-
-          <ul class="awards">
-            <li data-reveal><span class="mono">2026</span><div><h3>PhD Scholarship Winner — 42nd cycle</h3><p>Ranked 2nd; thematic scholarship in AI for Cybersecurity with Leonardo S.p.A., ITEE PhD programme.</p></div></li>
-            <li data-reveal><span class="mono">2026</span><div><h3>Research Fellowship Recipient</h3><p>Ranked 1st in a public competition: “AI Solutions for Digital Health and Cybersecurity”.</p></div></li>
-            <li data-reveal><span class="mono">2024</span><div><h3>External Expert — PON “Alunni competenti”</h3><p>Taught mathematics, logic and computational thinking to primary school students (IC2 Massaia, San Giorgio a Cremano).</p></div></li>
-            <li data-reveal><span class="mono">2023</span><div><h3>Neapolis Innovation Summer Campus</h3><p>Certificate of attendance — STMicroelectronics, Arzano.</p></div></li>
-            <li data-reveal><span class="mono">2019</span><div><h3>ESB Entry 3 Certificate</h3><p>English Speaking Board International.</p></div></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6 · SKILLS -->
+    <!-- 6 · SKILLS & AWARDS -->
     <section id="skills" class="section" data-section data-label="Skills">
       <div class="wrap">
         <div class="col">
-          <p class="mono kicker" data-reveal>06 — Skills</p>
-          <h2 class="split" data-reveal>The toolkit.</h2>
-          <dl class="skills">
-            <div data-reveal><dt class="mono">Programming</dt><dd>Python · C/C++ · Java</dd></div>
-            <div data-reveal><dt class="mono">Data Analysis</dt><dd>Weka · KNIME · Matlab</dd></div>
-            <div data-reveal><dt class="mono">Databases</dt><dd>MySQL · NoSQL · MongoDB · Neo4j · Pinecone · Elasticsearch</dd></div>
-            <div data-reveal><dt class="mono">Web Dev</dt><dd>HTML · CSS · JavaScript · Django · Streamlit</dd></div>
-            <div data-reveal><dt class="mono">Cloud</dt><dd>AWS · Aruba Cloud</dd></div>
-            <div data-reveal><dt class="mono">OS</dt><dd>Linux · macOS · Windows</dd></div>
-            <div data-reveal><dt class="mono">Tools</dt><dd>Git · LaTeX · Docker · Microsoft Office</dd></div>
-            <div data-reveal><dt class="mono">Languages</dt><dd>Italian (native) · English (B2)</dd></div>
-          </dl>
+          <p class="mono kicker" data-reveal>06 — Skills &amp; Awards</p>
+          <h2 class="split" data-reveal>Toolkit &amp; recognition.</h2>
+          <div class="chip-groups">
+            <div data-reveal><span class="mono chip-label">Languages</span><ul class="chips"><li>Python</li><li>C/C++</li><li>Java</li><li>JavaScript</li></ul></div>
+            <div data-reveal><span class="mono chip-label">Data &amp; ML</span><ul class="chips"><li>Transformers</li><li>Diffusion models</li><li>Federated Learning</li><li>Weka</li><li>KNIME</li><li>Matlab</li></ul></div>
+            <div data-reveal><span class="mono chip-label">Databases</span><ul class="chips"><li>MySQL</li><li>MongoDB</li><li>Neo4j</li><li>Pinecone</li><li>Elasticsearch</li></ul></div>
+            <div data-reveal><span class="mono chip-label">Web &amp; Cloud</span><ul class="chips"><li>Django</li><li>FastAPI</li><li>Streamlit</li><li>AWS</li><li>Aruba Cloud</li></ul></div>
+            <div data-reveal><span class="mono chip-label">Tools</span><ul class="chips"><li>Git</li><li>Docker</li><li>LaTeX</li><li>Linux · macOS</li></ul></div>
+            <div data-reveal><span class="mono chip-label">Spoken</span><ul class="chips"><li>Italian · native</li><li>English · B2</li></ul></div>
+          </div>
+          <ul class="awards">
+            <li data-reveal><span class="award-rank">#2</span><div><h3>PhD Scholarship, 42nd cycle</h3><p>Thematic scholarship in AI for Cybersecurity · 2026</p></div></li>
+            <li data-reveal><span class="award-rank">#1</span><div><h3>Research Fellowship</h3><p>AI Solutions for Digital Health &amp; Cybersecurity · 2026</p></div></li>
+            <li data-reveal><span class="award-rank">PON</span><div><h3>External Expert, “Alunni competenti”</h3><p>Computational thinking for primary school students · 2024</p></div></li>
+            <li data-reveal><span class="award-rank">ST</span><div><h3>Neapolis Innovation Summer Campus</h3><p>STMicroelectronics · 2023</p></div></li>
+          </ul>
         </div>
       </div>
     </section>

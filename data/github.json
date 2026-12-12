@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-12",
+  "user": "gabman78",
+  "repos": [
+    {
+      "name": "gabrielemangiacapre",
+      "description": "Personal website — Gabriele Mangiacapre, PhD Student in AI for Cybersecurity",
+      "html_url": "https://github.com/gabman78/gabrielemangiacapre",
+      "homepage": "https://gabman78.github.io/gabrielemangiacapre/",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "pushed_at": "2026-12-12T17:51:03Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "beb_family_website",
+      "description": "B&B Family Website",
+      "html_url": "https://github.com/gabman78/beb_family_website",
+      "homepage": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "pushed_at": "2026-06-20T11:23:20Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "BloodBuddyAI",
+      "description": null,
+      "html_url": "https://github.com/gabman78/BloodBuddyAI",
+      "homepage": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "pushed_at": "2026-04-15T10:21:41Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Voice2Care",
+      "description": "Voice2Care: AI-Powered Speech-to-Store&View Clinical Documentation",
+      "html_url": "https://github.com/gabman78/Voice2Care",
+      "homepage": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "pushed_at": "2026-04-15T09:58:25Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "AISystems",
+      "description": null,
+      "html_url": "https://github.com/gabman78/AISystems",
+      "homepage": null,
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "pushed_at": "2024-09-27T13:44:53Z",
+      "fork": false,
+      "archived": false
+    }
+  ]
+}

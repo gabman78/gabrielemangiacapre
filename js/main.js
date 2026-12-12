@@ -1,5 +1,6 @@
 import * as THREE from '../vendor/three.module.min.js';
 import { buildShapes } from './shapes.js';
+import { renderContent } from './content.js';
 
 const isTouch = matchMedia('(hover: none), (pointer: coarse)').matches;
 const FAST = new URLSearchParams(location.search).has('fast'); // debug: skip loader/intro
@@ -189,17 +190,19 @@ scene.add(group);
 
 // per-shape palettes and layout
 const PALETTES = [
-  ['#5ef2ff', '#9b6bff', '#ffffff'],
-  ['#4f8cff', '#5ef2ff', '#ffffff'],
-  ['#9b6bff', '#ff4fd8', '#5ef2ff'],
-  ['#00ffc3', '#3a7bff', '#ffffff'],
-  ['#5ef2ff', '#3a5bff', '#ff4fd8'],
-  ['#ffb36b', '#9b6bff', '#ffffff'],
+  ['#5ef2ff', '#9b6bff', '#ffffff'], // intro: core
+  ['#4f8cff', '#5ef2ff', '#ffffff'], // about: network
+  ['#ffb36b', '#9b6bff', '#ffffff'], // publications: galaxy
+  ['#5ef2ff', '#3a5bff', '#ff4fd8'], // projects: terrain
+  ['#9b6bff', '#ff4fd8', '#5ef2ff'], // experience: helix
+  ['#00ffc3', '#3a7bff', '#ffffff'], // education: knot
   ['#5ef2ff', '#9b6bff', '#00ffc3'],
   ['#5ef2ff', '#ff4fd8', '#ffffff'],
 ].map((p) => p.map((c) => new THREE.Color(c)));
-const SIDE = [0, 1, 1, 1, 1, 1, 1, 0]; // 1 = particles on the right, content on the left
-const SCALE = [1, 0.9, 0.82, 0.95, 0.85, 0.95, 1, 1];
+// 0 = centered, 1 = particles on the right of the content, 2 = full-width content over a dimmed field
+const SIDE = [0, 1, 2, 2, 1, 1, 1, 0];
+const OFFSET = SIDE.map((v) => (v === 1 ? 1 : 0));
+const SCALE = [1, 0.9, 1.35, 1.2, 0.82, 0.95, 1, 1];
 
 function visibleWidth() {
   const h = 2 * camera.position.z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
@@ -211,6 +214,7 @@ function visibleWidth() {
    ============================================================ */
 const sections = [...document.querySelectorAll('[data-section]')];
 const navLinks = [...document.querySelectorAll('.nav-links a')];
+const navEl = document.querySelector('.nav');
 const progNum = document.querySelector('.progress-num');
 const progLabel = document.querySelector('.progress-label');
 const progBar = document.querySelector('.progress-bar i');
@@ -228,6 +232,7 @@ function computeScroll() {
   const m = idx + (idx < SHAPES - 1 ? THREE.MathUtils.smoothstep(frac, 0.6, 1.0) : 0);
   targetMorph = Math.min(m, SHAPES - 1);
 
+  navEl.classList.toggle('scrolled', scrollY > 40);
   const max = document.documentElement.scrollHeight - innerHeight;
   progBar.style.transform = `scaleY(${max > 0 ? scrollY / max : 0})`;
 
@@ -238,6 +243,7 @@ function computeScroll() {
     const id = s.id;
     navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
     document.body.classList.toggle('side-mode', SIDE[idx] === 1);
+    document.body.classList.toggle('wide-mode', SIDE[idx] === 2);
   }
 }
 addEventListener('scroll', computeScroll, { passive: true });
@@ -292,7 +298,7 @@ function tick() {
   // layout: shift particles beside the content on wide screens
   const i = Math.floor(currentMorph), f = currentMorph - i;
   const j = Math.min(i + 1, SHAPES - 1);
-  const side = SIDE[i] + (SIDE[j] - SIDE[i]) * f;
+  const side = OFFSET[i] + (OFFSET[j] - OFFSET[i]) * f;
   const scale = SCALE[i] + (SCALE[j] - SCALE[i]) * f;
   const wide = innerWidth > 900;
   const targetX = wide ? side * visibleWidth() * 0.22 : 0;
@@ -371,20 +377,29 @@ function countUp(el) {
   requestAnimationFrame(step);
 }
 
+let io = null;
+let revealsStarted = false;
+const observed = new WeakSet();
 function startReveals() {
-  const io = new IntersectionObserver(
+  revealsStarted = true;
+  io ??= new IntersectionObserver(
     (entries) => {
       entries.forEach((e) => {
         if (!e.isIntersecting) return;
-        e.target.classList.add('in');
-        e.target.querySelectorAll('[data-count]').forEach(countUp);
-        io.unobserve(e.target);
+        const el = e.target;
+        el.classList.add('in');
+        el.querySelectorAll('[data-count]').forEach(countUp);
+        io.unobserve(el);
+        // drop the stagger once revealed so hover/tilt stay snappy
+        setTimeout(() => { el.style.transitionDelay = ''; }, 1700);
       });
     },
     { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
   );
   // stagger siblings that enter together
   document.querySelectorAll('[data-reveal]').forEach((el) => {
+    if (observed.has(el)) return;
+    observed.add(el);
     const sibs = [...el.parentElement.children].filter((c) => c.hasAttribute('data-reveal'));
     el.style.transitionDelay = `${Math.min(sibs.indexOf(el), 6) * 90}ms`;
     io.observe(el);
@@ -394,7 +409,8 @@ function startReveals() {
 /* ============================================================
    Micro-interactions: cursor, scramble, magnetic, tilt
    ============================================================ */
-if (!isTouch) {
+function initInteractions() {
+  if (isTouch) return;
   const dot = document.querySelector('.cursor-dot');
   const ring = document.querySelector('.cursor-ring');
   let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y;
@@ -407,9 +423,9 @@ if (!isTouch) {
     requestAnimationFrame(loop);
   };
   loop();
-  document.querySelectorAll('a, button, .card, .tags li').forEach((el) => {
-    el.addEventListener('pointerenter', () => document.body.classList.add('cursor-hover'));
-    el.addEventListener('pointerleave', () => document.body.classList.remove('cursor-hover'));
+  const HOVER = 'a, button, summary, .pub-card, .proj-card, .area, .edu';
+  document.addEventListener('pointerover', (e) => {
+    document.body.classList.toggle('cursor-hover', !!e.target.closest(HOVER));
   });
 
   const GLYPHS = '!<>-_\\/[]{}—=+*^?#01';
@@ -465,11 +481,20 @@ const barEl = document.querySelector('.loader-bar i');
 const loadStart = performance.now();
 const LOAD_MIN = reduceMotion ? 200 : 1900;
 let fontsReady = false;
+let contentReady = false;
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { fontsReady = true; });
-setTimeout(() => { fontsReady = true; }, 3500); // never block on slow font CDN
+renderContent()
+  .catch((e) => console.warn('content', e))
+  .finally(() => {
+    contentReady = true;
+    initInteractions();
+    computeScroll();
+    if (revealsStarted) startReveals(); // content arrived after the intro
+  });
+setTimeout(() => { fontsReady = true; contentReady = true; }, 3500); // never block on slow networks
 
 function loaderStep(now) {
-  const raw = Math.min((now - loadStart) / LOAD_MIN, fontsReady ? 1 : 0.92);
+  const raw = Math.min((now - loadStart) / LOAD_MIN, fontsReady && contentReady ? 1 : 0.92);
   const p = 1 - Math.pow(1 - raw, 2.4);
   countEl.textContent = String(Math.round(p * 100)).padStart(3, '0');
   barEl.style.transform = `scaleX(${p})`;

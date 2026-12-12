@@ -1,0 +1,67 @@
+{
+  "featured": [
+    {
+      "title": "AI Cybersecurity Dataset Observatory",
+      "kind": "Research tool",
+      "year": 2026,
+      "summary": "A curated, continuously updated public catalog of datasets for AI in cybersecurity. Every dataset is verified for scope and validity, described along a common taxonomy and linked to its original and derived versions.",
+      "highlights": ["Weekly updates", "Public changelog", "Community suggestions", "v1.1 · Nov 2026"],
+      "stack": ["Taxonomy", "Open data", "Companion paper"],
+      "links": [
+        { "label": "Website", "url": "https://traffic-arclab.github.io/observatory/" },
+        { "label": "Paper", "url": "https://arxiv.org/abs/2611.20812" }
+      ],
+      "hue": 186,
+      "glyph": "◎"
+    },
+    {
+      "title": "Traffic ARCLAB",
+      "kind": "Research group website",
+      "year": 2026,
+      "summary": "The new website of the Traffic research group (DIETI, Federico II): people, research topics, publications, news, datasets such as MIRAGE, workshops, openings, and the integrated Dataset Observatory.",
+      "highlights": ["Responsive", "Light / dark theme"],
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "links": [{ "label": "Website", "url": "https://traffic-arclab.github.io/" }],
+      "hue": 220,
+      "glyph": "⌘"
+    },
+    {
+      "title": "IoRestauro",
+      "kind": "AI for art restoration · Freelance",
+      "year": 2026,
+      "summary": "A digital assistant for a professional art restorer: colour analysis matched to historical pigments, material recognition through visual embeddings, iconographic hypotheses from a vision-language model, and a RAG chat over a restoration knowledge base.",
+      "highlights": ["Colour science", "Computer vision", "RAG"],
+      "stack": ["FastAPI", "PostgreSQL + pgvector", "OpenCV", "Claude API"],
+      "links": [],
+      "hue": 28,
+      "glyph": "✦"
+    },
+    {
+      "title": "BloodBuddyAI",
+      "kind": "Health AI",
+      "year": 2025,
+      "summary": "OCR plus an advanced RAG pipeline that reads blood-test reports and explains them interactively, using clinical history, BioBERT for medical NER and LLaMA 4.",
+      "highlights": ["Dataset on Hugging Face · 250+ downloads"],
+      "stack": ["Python", "Streamlit", "BioBERT", "Elasticsearch", "Pinecone"],
+      "repo": "BloodBuddyAI",
+      "links": [
+        { "label": "Dataset", "url": "https://huggingface.co/datasets/Gabman78/NHANES_Structured_Health_Profiles_2021-2023" }
+      ],
+      "hue": 350,
+      "glyph": "✚"
+    },
+    {
+      "title": "Voice2Care",
+      "kind": "Health AI",
+      "year": 2025,
+      "summary": "Turns a doctor's dictation into structured PDF clinical reports with Whisper, updates the patient database in real time and surfaces insights across the whole dataset.",
+      "highlights": ["Speech-to-text", "Structured reports"],
+      "stack": ["Python", "Whisper", "LLaMA 3", "MongoDB", "Streamlit"],
+      "repo": "Voice2Care",
+      "links": [],
+      "hue": 265,
+      "glyph": "◉"
+    }
+  ],
+  "hide_repos": ["gabrielemangiacapre"]
+}
