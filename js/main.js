@@ -1,6 +1,6 @@
 import * as THREE from '../vendor/three.module.min.js';
-import { buildShapes } from './shapes.js';
-import { renderContent } from './content.js';
+import { buildShapes } from './shapes.js?v=202612121903';
+import { renderContent } from './content.js?v=202612121903';
 
 const isTouch = matchMedia('(hover: none), (pointer: coarse)').matches;
 const FAST = new URLSearchParams(location.search).has('fast'); // debug: skip loader/intro

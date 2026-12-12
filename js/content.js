@@ -9,7 +9,7 @@ async function json(url, ms = 6000) {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), ms);
   try {
-    const r = await fetch(url, { signal: ctl.signal });
+    const r = await fetch(url, { signal: ctl.signal, cache: 'no-cache' });
     if (!r.ok) throw new Error(r.status);
     return await r.json();
   } finally {
