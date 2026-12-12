@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabriele Mangiacapre — AI for Cybersecurity</title>
+  <meta name="description" content="Gabriele Mangiacapre — PhD Student in AI for Cybersecurity, University of Naples Federico II (ARCLAB)." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2210%22 fill=%22none%22 stroke=%22%235ef2ff%22 stroke-width=%223%22/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- LOADER -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="mono loader-label">Initializing neural core</span>
+      <span class="loader-count">000</span>
+      <div class="loader-bar"><i></i></div>
+      <span class="mono loader-sub">ARCLAB · Naples · 2026</span>
+    </div>
+  </div>
+
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="cursor" aria-hidden="true"><div class="cursor-ring"></div><div class="cursor-dot"></div></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#intro" class="logo" data-scramble>G/M</a>
+    <nav class="nav-links">
+      <a href="#about" data-scramble>About</a>
+      <a href="#experience" data-scramble>Experience</a>
+      <a href="#research" data-scramble>Research</a>
+      <a href="#projects" data-scramble>Projects</a>
+      <a href="#contact" data-scramble>Contact</a>
+    </nav>
+  </header>
+
+  <aside class="progress" aria-hidden="true">
+    <span class="mono progress-num">01</span>
+    <div class="progress-bar"><i></i></div>
+    <span class="mono progress-total">08</span>
+    <span class="mono progress-label">Intro</span>
+  </aside>
+
+  <main>
+
+    <!-- 0 · INTRO -->
+    <section id="intro" class="section hero" data-section data-label="Intro">
+      <div class="hero-inner">
+        <p class="mono kicker" data-reveal>PhD Student · AI for Cybersecurity</p>
+        <h1 class="hero-title">
+          <span class="line split" data-reveal>Gabriele</span>
+          <span class="line split outline" data-reveal>Mangiacapre</span>
+        </h1>
+        <p class="hero-sub" data-reveal>
+          Teaching machines to read network traffic — and to defend it.<br />
+          University of Naples “Federico II” · ARCLAB · in collaboration with Leonardo S.p.A.
+        </p>
+      </div>
+      <a href="#about" class="scroll-hint mono" data-reveal><span>Scroll to explore</span><i></i></a>
+    </section>
+
+    <!-- 1 · ABOUT -->
+    <section id="about" class="section" data-section data-label="About">
+      <div class="wrap">
+        <div class="col">
+          <div class="profile" data-reveal>
+            <figure class="portrait" data-tilt>
+              <span class="portrait-frame">
+                <img src="img/portrait.jpg" alt="Portrait of Gabriele Mangiacapre" width="720" height="720" loading="lazy" />
+                <span class="portrait-scan" aria-hidden="true"></span>
+              </span>
+              <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            </figure>
+            <div class="profile-meta">
+              <p class="mono kicker">01 — About</p>
+              <p class="profile-name">Gabriele Mangiacapre</p>
+              <p class="mono profile-role">PhD Student · ARCLAB<br />Naples, Italy</p>
+            </div>
+          </div>
+          <h2 class="split" data-reveal>Intrusion detection, adversarial ML, federated GenAI.</h2>
+          <p class="lead" data-reveal>
+            I'm a PhD student in Information Technology and Electrical Engineering (42nd cycle) at the
+            University of Naples “Federico II”, working in the ARCLAB group on a thematic scholarship in
+            <strong>AI for Cybersecurity</strong> in collaboration with <strong>Leonardo S.p.A.</strong>
+          </p>
+          <p data-reveal>
+            My research focuses on making Network Intrusion Detection Systems smarter, more robust and privacy-aware:
+            from explainable adversarial attacks to federated, continual and generative learning on network traffic.
+          </p>
+          <ul class="tags" data-reveal>
+            <li>Network Intrusion Detection</li>
+            <li>Adversarial ML &amp; XAI</li>
+            <li>Federated Learning</li>
+            <li>Continual Learning</li>
+            <li>Privacy-preserving ML</li>
+            <li>GenAI for synthetic traffic</li>
+            <li>Traffic Classification</li>
+          </ul>
+          <div class="stats" data-reveal>
+            <div><span class="stat-num">110<small>/110</small></span><span class="mono stat-label">MSc cum laude</span></div>
+            <div><span class="stat-num">#1</span><span class="mono stat-label">Research fellowship rank</span></div>
+            <div><span class="stat-num">#2</span><span class="mono stat-label">PhD admission rank</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · EXPERIENCE -->
+    <section id="experience" class="section" data-section data-label="Experience">
+      <div class="wrap">
+        <div class="col">
+          <p class="mono kicker" data-reveal>02 — Education &amp; Experience</p>
+          <h2 class="split" data-reveal>The path so far.</h2>
+          <ol class="timeline">
+            <li data-reveal>
+              <span class="mono t-date">Nov '26 — Present</span>
+              <h3>PhD Student in ITEE, 42nd cycle</h3>
+              <p class="t-org">University of Naples “Federico II” — ARCLAB · Naples</p>
+              <p>Thematic scholarship in <strong>AI for Cybersecurity</strong>, in collaboration with <strong>Leonardo S.p.A.</strong></p>
+            </li>
+            <li data-reveal>
+              <span class="mono t-date">Feb '26 — Oct '26</span>
+              <h3>Postgraduate Researcher</h3>
+              <p class="t-org">ARCLAB — University of Naples “Federico II”</p>
+              <p>Research Fellowship in <em>AI Solutions for Digital Health and Cybersecurity</em>.</p>
+              <ul>
+                <li>Designed and benchmarked deep learning models for generation and classification of multi-protocol network traffic.</li>
+                <li>Engineered XAI-driven adversarial perturbations to expose and mitigate NIDS vulnerabilities.</li>
+                <li>Built scalable Federated Learning architectures tackling catastrophic forgetting with privacy preservation.</li>
+                <li>Used Transformers and Diffusion Models for high-fidelity synthetic traffic generation.</li>
+                <li>Designed and built the <strong>AI Cybersecurity Dataset Observatory</strong>.</li>
+              </ul>
+            </li>
+            <li data-reveal>
+              <span class="mono t-date">Sep '25 — Feb '26</span>
+              <h3>Undergraduate Researcher</h3>
+              <p class="t-org">ARCLAB — University of Naples “Federico II”</p>
+              <p>Traffic analysis &amp; classification · XAI-guided adversarial attacks on NIDS · Federated Class-Incremental Learning · Federated GenAI for traffic generation.</p>
+            </li>
+            <li data-reveal>
+              <span class="mono t-date">2025 — 2026</span>
+              <h3>Freelance Web Developer</h3>
+              <p class="t-org">Full-stack development</p>
+              <p>Production Django apps: an e-commerce clothing store, a B&amp;B showcase platform, and IoRestauro, an AI-assisted platform for an art restorer.</p>
+            </li>
+            <li data-reveal>
+              <span class="mono t-date">2024 — 2026</span>
+              <h3>MSc in Computer Engineering — 110/110 cum laude</h3>
+              <p class="t-org">University of Naples “Federico II”</p>
+              <p>Data Engineering &amp; Artificial Intelligence, with a curriculum including Cybersecurity.</p>
+            </li>
+            <li data-reveal>
+              <span class="mono t-date">2021 — 2024</span>
+              <h3>BSc in Computer Engineering</h3>
+              <p class="t-org">University of Naples “Federico II”</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · RESEARCH / THESES -->
+    <section id="research" class="section" data-section data-label="Research">
+      <div class="wrap">
+        <div class="col">
+          <p class="mono kicker" data-reveal>03 — Theses</p>
+          <h2 class="split" data-reveal>FedGenAI.</h2>
+          <p class="mono meta" data-reveal>MSc Thesis · Jul '25 — Jan '26 · Supervisors: Prof. A. Pescapé, Prof. D. Ciuonzo, Dr. F. Cerasuolo</p>
+          <p class="lead" data-reveal><em>A Federated Learning Framework for Network Traffic Generation using Generative AI models.</em></p>
+          <p data-reveal>
+            Privacy regulations and data silos make it hard to collect the datasets AI-based security needs.
+            FedGenAI combines large sequence models with Federated Learning to generate synthetic traffic collaboratively,
+            without exchanging raw data. Evaluated on the Mirage-2019 mobile traffic dataset under IID and non-IID partitions,
+            benchmarking architectures, aggregation strategies and quantization methods.
+          </p>
+          <div class="stats" data-reveal>
+            <div><span class="stat-num" data-count="82.4">0</span><span class="stat-num-suffix">%</span><span class="mono stat-label">F1, non-IID, 2–5 clients</span></div>
+            <div><span class="stat-num">≈</span><span class="mono stat-label">Centralized synthetic training</span></div>
+          </div>
+
+          <div class="sub-block" data-reveal>
+            <p class="mono meta">BSc Thesis · Dec '23 — Feb '24 · Supervisor: Prof. S. Marrone</p>
+            <h3>Digital Photography in the Era of Generative Models</h3>
+            <p>How generative AI and text-to-image architectures are redefining visual content creation — their mechanics, professional applications and the ethical debate around AI-generated media.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · PROJECTS -->
+    <section id="projects" class="section" data-section data-label="Projects">
+      <div class="wrap">
+        <div class="col col-wide">
+          <p class="mono kicker" data-reveal>04 — Released Projects</p>
+          <h2 class="split" data-reveal>Things I've shipped.</h2>
+          <div class="cards">
+            <a class="card" href="https://traffic-arclab.github.io/observatory/" target="_blank" rel="noopener" data-reveal data-tilt>
+              <span class="mono card-year">2026 · Research tool</span>
+              <h3>AI Cybersecurity Dataset Observatory</h3>
+              <p>Curated, continuously updated public catalog of datasets for AI in cybersecurity, with a companion paper. Common taxonomy, verified scope and lineage between original and derived datasets. Weekly updates, public changelog, community suggestions.</p>
+              <span class="mono card-link">traffic-arclab.github.io/observatory ↗</span>
+            </a>
+            <a class="card" href="https://traffic-arclab.github.io/" target="_blank" rel="noopener" data-reveal data-tilt>
+              <span class="mono card-year">2026 · Website</span>
+              <h3>Traffic ARCLAB — Research Group Website</h3>
+              <p>The whole new website of the Traffic research group (DIETI): people, research, publications, news, datasets (e.g. MIRAGE), workshops, openings and the integrated Dataset Observatory. Responsive, light/dark theme.</p>
+              <span class="mono card-link">traffic-arclab.github.io ↗</span>
+            </a>
+            <div class="card" data-reveal data-tilt>
+              <span class="mono card-year">2026 · Freelance</span>
+              <h3>IoRestauro — AI-Assisted Art Restoration</h3>
+              <p>Digital assistant for an art restorer: colour analysis matched to historical pigments, material recognition via visual embeddings, iconographic hypotheses from a VLM, RAG chat over a restoration knowledge base, and flagged reintegration proposals.</p>
+              <span class="mono card-stack">FastAPI · PostgreSQL + pgvector · OpenCV · colour-science · Claude API</span>
+            </div>
+            <a class="card" href="https://github.com/gabman78/BloodBuddyAI" target="_blank" rel="noopener" data-reveal data-tilt>
+              <span class="mono card-year">2025 · Health AI</span>
+              <h3>BloodBuddyAI</h3>
+              <p>OCR + advanced RAG for blood-test report analysis. Integrates clinical history with a synthetic NHANES-derived dataset (on Hugging Face, 250+ downloads), BioBERT for medical NER and LLaMA4 for interactive interpretations.</p>
+              <span class="mono card-link">github.com/gabman78/BloodBuddyAI ↗</span>
+            </a>
+            <a class="card" href="https://github.com/gabman78/Voice2Care" target="_blank" rel="noopener" data-reveal data-tilt>
+              <span class="mono card-year">2025 · Health AI</span>
+              <h3>Voice2Care</h3>
+              <p>Voice-to-report automation for healthcare: Whisper speech-to-text turns the doctor's dictation into structured PDF reports, updates the patient database in real time and surfaces insights across the dataset.</p>
+              <span class="mono card-link">github.com/gabman78/Voice2Care ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · PUBLICATIONS & AWARDS -->
+    <section id="publications" class="section" data-section data-label="Publications">
+      <div class="wrap">
+        <div class="col">
+          <p class="mono kicker" data-reveal>05 — Publications &amp; Awards</p>
+          <h2 class="split" data-reveal>Papers &amp; recognition.</h2>
+
+          <div class="pub" data-reveal>
+            <span class="mono pub-tag">Under review · 2026</span>
+            <p>F. Cerasuolo, <strong>G. Mangiacapre</strong>, A. Pescapè — <em>The Cybersecurity Dataset Observatory: Which Data for AI in Cybersecurity?</em></p>
+            <a class="mono link" href="https://arxiv.org/abs/2611.20812" target="_blank" rel="noopener" data-scramble>arXiv:2611.20812 ↗</a>
+          </div>
+          <p data-reveal class="muted">Full list of conference publications on
+            <a class="link" href="https://scholar.google.com/citations?user=KHmw3P8AAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+          </p>
+
+          <ul class="awards">
+            <li data-reveal><span class="mono">2026</span><div><h3>PhD Scholarship Winner — 42nd cycle</h3><p>Ranked 2nd; thematic scholarship in AI for Cybersecurity with Leonardo S.p.A., ITEE PhD programme.</p></div></li>
+            <li data-reveal><span class="mono">2026</span><div><h3>Research Fellowship Recipient</h3><p>Ranked 1st in a public competition: “AI Solutions for Digital Health and Cybersecurity”.</p></div></li>
+            <li data-reveal><span class="mono">2024</span><div><h3>External Expert — PON “Alunni competenti”</h3><p>Taught mathematics, logic and computational thinking to primary school students (IC2 Massaia, San Giorgio a Cremano).</p></div></li>
+            <li data-reveal><span class="mono">2023</span><div><h3>Neapolis Innovation Summer Campus</h3><p>Certificate of attendance — STMicroelectronics, Arzano.</p></div></li>
+            <li data-reveal><span class="mono">2019</span><div><h3>ESB Entry 3 Certificate</h3><p>English Speaking Board International.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · SKILLS -->
+    <section id="skills" class="section" data-section data-label="Skills">
+      <div class="wrap">
+        <div class="col">
+          <p class="mono kicker" data-reveal>06 — Skills</p>
+          <h2 class="split" data-reveal>The toolkit.</h2>
+          <dl class="skills">
+            <div data-reveal><dt class="mono">Programming</dt><dd>Python · C/C++ · Java</dd></div>
+            <div data-reveal><dt class="mono">Data Analysis</dt><dd>Weka · KNIME · Matlab</dd></div>
+            <div data-reveal><dt class="mono">Databases</dt><dd>MySQL · NoSQL · MongoDB · Neo4j · Pinecone · Elasticsearch</dd></div>
+            <div data-reveal><dt class="mono">Web Dev</dt><dd>HTML · CSS · JavaScript · Django · Streamlit</dd></div>
+            <div data-reveal><dt class="mono">Cloud</dt><dd>AWS · Aruba Cloud</dd></div>
+            <div data-reveal><dt class="mono">OS</dt><dd>Linux · macOS · Windows</dd></div>
+            <div data-reveal><dt class="mono">Tools</dt><dd>Git · LaTeX · Docker · Microsoft Office</dd></div>
+            <div data-reveal><dt class="mono">Languages</dt><dd>Italian (native) · English (B2)</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · CONTACT -->
+    <section id="contact" class="section hero contact" data-section data-label="Contact">
+      <div class="hero-inner">
+        <p class="mono kicker" data-reveal>07 — Contact</p>
+        <h2 class="contact-title split" data-reveal>Let's talk.</h2>
+        <a class="contact-mail" href="mailto:gabriele.mangiacapre@unina.it" data-reveal data-magnetic>gabriele.mangiacapre@unina.it</a>
+        <div class="socials" data-reveal>
+          <a href="https://www.linkedin.com/in/gabriele-mangiacapre-554584239/" target="_blank" rel="noopener" data-scramble data-magnetic>LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=KHmw3P8AAAAJ" target="_blank" rel="noopener" data-scramble data-magnetic>Scholar</a>
+          <a href="https://www.researchgate.net/profile/Gabriele-Mangiacapre" target="_blank" rel="noopener" data-scramble data-magnetic>ResearchGate</a>
+          <a href="https://github.com/gabman78" target="_blank" rel="noopener" data-scramble data-magnetic>GitHub</a>
+        </div>
+      </div>
+      <footer class="mono footer">© 2026 Gabriele Mangiacapre · Naples, Italy</footer>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
